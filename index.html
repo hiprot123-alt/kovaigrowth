@@ -1,0 +1,1031 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOVAI.GROWTH — Digital Growth Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #101412;
+  --panel: #171e19;
+  --green: #a5f5b0;
+  --muted: #a0aaa3;
+  --white: #f5f8f5;
+  --line: #ffffff18;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: 90%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: #101412ed;
+  backdrop-filter: blur(15px);
+  z-index: 100;
+  padding: 0 5%;
+}
+
+.logo {
+  font-family: 'Space Grotesk';
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+
+.logo span { color: var(--green); }
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #bdc5be;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--green); }
+
+.nav-button {
+  border: 1px solid #ffffff50;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-button:hover {
+  background: var(--green);
+  color: #101412;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  padding: 90px 0 110px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 70% 30%, #145d3945, transparent 48%),
+    radial-gradient(ellipse at 10% 90%, #174c3230, transparent 45%);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.5fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(55px, 7vw, 88px);
+  line-height: .99;
+  letter-spacing: -5px;
+  font-weight: 600;
+}
+
+.hero h1 span { color: var(--green); }
+
+.hero-description {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 380px;
+}
+
+.hero-cta {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 24px;
+  border-radius: 5px;
+  background: var(--green);
+  color: #101412;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.hero-cta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #9ff5ae30;
+}
+
+.hero-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 45px;
+  color: #c4ccc6;
+  font-size: 13px;
+}
+
+.hero-notes span::before {
+  content: "↗";
+  color: var(--green);
+  margin-right: 12px;
+}
+
+/* HERO COLLAGE */
+
+.collage {
+  position: relative;
+  min-height: 550px;
+}
+
+.main-photo {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  width: 78%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  filter: brightness(.8);
+}
+
+.floating-photo {
+  position: absolute;
+  width: 40%;
+  height: 230px;
+  object-fit: cover;
+  right: 0;
+  top: 180px;
+  border: 5px solid var(--bg);
+  border-radius: 8px;
+}
+
+.small-card {
+  position: absolute;
+  background: #1c2920;
+  border: 1px solid #b0ffbd30;
+  padding: 20px;
+  bottom: 5px;
+  left: 10%;
+  width: 230px;
+  border-radius: 8px;
+  z-index: 3;
+}
+
+.small-card small {
+  color: var(--green);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.small-card h3 {
+  font-family: 'Space Grotesk';
+  font-size: 22px;
+  margin-top: 9px;
+}
+
+.small-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.photo-caption {
+  position: absolute;
+  right: 0;
+  bottom: 35px;
+  font-size: 10px;
+  color: var(--green);
+  letter-spacing: 2px;
+}
+
+/* STATS */
+
+.stats {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 32px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.stat h2 {
+  font-family: 'Space Grotesk';
+  font-size: 35px;
+  color: var(--green);
+}
+
+.stat p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* SECTION HEADINGS */
+
+section.content-section {
+  padding: 110px 0;
+}
+
+.section-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.section-heading {
+  font-family: 'Space Grotesk';
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.1;
+  margin-top: 18px;
+  letter-spacing: -2px;
+}
+
+.section-description {
+  color: var(--muted);
+  max-width: 520px;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.service {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.service:hover {
+  transform: translateY(-7px);
+  border-color: #a5f5b060;
+}
+
+.service img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(.8);
+}
+
+.service-content {
+  padding: 27px;
+}
+
+.service-number {
+  color: var(--green);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.service h3 {
+  font-family: 'Space Grotesk';
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.service p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+  background: #171e19;
+  padding: 100px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about h2 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(38px, 5vw, 55px);
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin-top: 18px;
+}
+
+.about p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 22px;
+}
+
+.about-list {
+  list-style: none;
+  margin-top: 25px;
+}
+
+.about-list li {
+  margin: 15px 0;
+  color: #d9e1da;
+  font-size: 13px;
+}
+
+.about-list span {
+  color: var(--green);
+  margin-right: 12px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 15px;
+  margin-top: 45px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 6px;
+  filter: brightness(.78);
+  transition: .4s;
+}
+
+.gallery-grid img:hover {
+  filter: brightness(1);
+  transform: scale(1.02);
+}
+
+/* EVENT */
+
+.event {
+  background: linear-gradient(110deg,#153b2a,#14241b);
+  padding: 90px 0;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.event-item {
+  padding: 27px;
+  border: 1px solid #a5f5b035;
+  border-radius: 8px;
+}
+
+.event-item small {
+  color: var(--green);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.event-item h3 {
+  font-family: 'Space Grotesk';
+  font-size: 22px;
+  margin-top: 12px;
+}
+
+.event-item p {
+  color: #bac6bc;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* CTA */
+
+.cta {
+  text-align: center;
+  padding: 110px 20px;
+  background:
+    radial-gradient(ellipse at center,#1b663c70,transparent 70%),
+    #101412;
+}
+
+.cta h2 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(38px, 6vw, 66px);
+  letter-spacing: -3px;
+}
+
+.cta p {
+  color: var(--muted);
+  margin: 20px auto 0;
+  max-width: 480px;
+  line-height: 1.8;
+}
+
+.cta a { margin-top: 30px; }
+
+/* FORM */
+
+.registration {
+  background: #171e19;
+  padding: 95px 0;
+}
+
+.form-box {
+  max-width: 620px;
+  margin: 40px auto 0;
+  padding: 40px;
+  background: #101412;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.form-box h3 {
+  font-family: 'Space Grotesk';
+  font-size: 28px;
+}
+
+.form-box > p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 10px 0 30px;
+}
+
+.form-group { margin-bottom: 20px; }
+
+label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 9px;
+  color: #dce4dd;
+}
+
+input, select {
+  width: 100%;
+  background: #1b241e;
+  border: 1px solid #ffffff20;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+  outline: none;
+  font-family: inherit;
+}
+
+input:focus, select:focus {
+  border-color: var(--green);
+}
+
+select option { background: #171e19; }
+
+.submit {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  background: var(--green);
+  padding: 16px;
+  border-radius: 5px;
+  font-weight: 800;
+  color: #101412;
+}
+
+#message {
+  color: var(--green);
+  font-size: 13px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 35px 0;
+  text-align: center;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .hero-grid, .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-grid { gap: 40px; }
+
+  .collage { min-height: 480px; }
+
+  .services-grid { grid-template-columns: 1fr 1fr; }
+
+  .nav-links { display: none; }
+
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+
+  .event-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width:550px) {
+  nav { height: 70px; }
+
+  .logo { font-size: 20px; }
+
+  .nav-button { font-size: 10px; padding: 10px 12px; }
+
+  .hero { padding: 65px 0; }
+
+  .hero h1 { font-size: 57px; }
+
+  .collage { min-height: 380px; }
+
+  .main-photo {
+    height: 240px;
+    width: 88%;
+  }
+
+  .floating-photo {
+    height: 160px;
+    width: 43%;
+    top: 170px;
+  }
+
+  .small-card {
+    width: 185px;
+    padding: 14px;
+    bottom: 0;
+    left: 2%;
+  }
+
+  .small-card h3 { font-size: 18px; }
+
+  .photo-caption { bottom: 10px; }
+
+  .stats-grid { gap: 10px; }
+
+  .stat h2 { font-size: 26px; }
+
+  .stat p { font-size: 10px; }
+
+  section.content-section { padding: 75px 0; }
+
+  .services-grid,
+  .gallery-grid { grid-template-columns: 1fr; }
+
+  .gallery-grid img { height: 220px; }
+
+  .about-image { height: 290px; }
+
+  .form-box { padding: 25px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home" class="logo">KOVAI<span></span>GROWTH</a>
+
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#services">What We Do</a>
+    <a href="#about">About</a>
+    <a href="#event">Workshop</a>
+  </div>
+
+  <a href="#register" class="nav-button">Let's Connect ↗</a>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+<div class="container hero-grid">
+
+  <div class="reveal">
+    <div class="eyebrow">INDEPENDENT DIGITAL GROWTH STUDIO</div>
+
+    <h1>
+      Think<br>
+      Bigger.<br>
+      <span>Grow</span><br>
+      Smarter.
+    </h1>
+
+    <p class="hero-description">
+      Helping businesses and ambitious individuals
+      discover the power of digital marketing,
+      modern websites and intelligent automation.
+    </p>
+
+    <a href="#register" class="hero-cta">Explore The Workshop ↗</a>
+
+    <div class="hero-notes">
+      <span>Digital Marketing & Strategy</span>
+      <span>Websites & Landing Pages</span>
+      <span>AI & Business Automation</span>
+    </div>
+  </div>
+
+  <div class="collage reveal">
+
+    <img class="main-photo"
+    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200&auto=format&fit=crop&q=85"
+    alt="Business team collaborating">
+
+    <img class="floating-photo"
+    src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop&q=85"
+    alt="Marketing team planning">
+
+    <div class="small-card">
+      <small>BASED IN COIMBATORE</small>
+      <h3>Ideas Into Impact.</h3>
+      <p>Building skills for a digital-first world.</p>
+    </div>
+
+    <div class="photo-caption">STRATEGY / CREATIVITY / GROWTH</div>
+
+  </div>
+
+</div>
+</header>
+
+<!-- STATS -->
+
+<div class="stats">
+<div class="container stats-grid">
+
+  <div class="stat">
+    <h2>01</h2>
+    <p>Creative Thinking</p>
+  </div>
+
+  <div class="stat">
+    <h2>03</h2>
+    <p>Learning Areas</p>
+  </div>
+
+  <div class="stat">
+    <h2>100%</h2>
+    <p>Practical Approach</p>
+  </div>
+
+</div>
+</div>
+
+<!-- SERVICES -->
+
+<section class="content-section" id="services">
+<div class="container">
+
+  <div class="reveal">
+    <div class="section-label">WHAT WE EXPLORE</div>
+    <h2 class="section-heading">
+      The Digital World.<br>
+      <span style="color:var(--green)">Made Practical.</span>
+    </h2>
+    <p class="section-description">
+      Discover the essential skills that help modern
+      businesses connect with customers and grow online.
+    </p>
+  </div>
+
+  <div class="services-grid">
+
+    <article class="service reveal">
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&auto=format&fit=crop&q=85" alt="Business marketing strategy">
+      <div class="service-content">
+        <div class="service-number">01 / MARKETING</div>
+        <h3>Digital Marketing</h3>
+        <p>Explore social media, brand positioning, content strategy and lead generation.</p>
+      </div>
+    </article>
+
+    <article class="service reveal">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&auto=format&fit=crop&q=85" alt="Web development on laptop">
+      <div class="service-content">
+        <div class="service-number">02 / DIGITAL DESIGN</div>
+        <h3>Websites & Landing Pages</h3>
+        <p>Discover how beautiful digital experiences can turn visitors into customers.</p>
+      </div>
+    </article>
+
+    <article class="service reveal">
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop&q=85" alt="Business analytics">
+      <div class="service-content">
+        <div class="service-number">03 / TECHNOLOGY</div>
+        <h3>AI & Automation</h3>
+        <p>Explore useful AI tools and automated workflows for everyday business operations.</p>
+      </div>
+    </article>
+
+    <article class="service reveal">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=900&auto=format&fit=crop&q=85" alt="Business collaboration">
+      <div class="service-content">
+        <div class="service-number">04 / BUSINESS</div>
+        <h3>Business Growth</h3>
+        <p>Understand customer journeys, digital presence and modern business opportunities.</p>
+      </div>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<div class="container about-grid">
+
+  <div class="reveal">
+    <img class="about-image"
+    src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1000&auto=format&fit=crop&q=85"
+    alt="Modern professional workspace">
+  </div>
+
+  <div class="reveal">
+    <div class="section-label">OUR APPROACH</div>
+
+    <h2>
+      Not Just Learning.<br>
+      <span style="color:var(--green)">Building Something.</span>
+    </h2>
+
+    <p>
+      KOVAI.GROWTH is a sample digital growth
+      workshop concept created for businesses,
+      students, freelancers and entrepreneurs in
+      Coimbatore.
+    </p>
+
+    <ul class="about-list">
+      <li><span>↗</span> Learn through practical examples</li>
+      <li><span>↗</span> Understand real business challenges</li>
+      <li><span>↗</span> Explore modern digital tools</li>
+      <li><span>↗</span> Build confidence through application</li>
+    </ul>
+  </div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="content-section">
+<div class="container">
+
+  <div class="reveal">
+    <div class="section-label">THE EXPERIENCE</div>
+    <h2 class="section-heading">Ideas Meet <span style="color:var(--green)">People.</span></h2>
+    <p class="section-description">
+      A collaborative environment where creativity,
+      technology and learning come together.
+    </p>
+  </div>
+
+  <div class="gallery-grid reveal">
+    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&auto=format&fit=crop&q=85" alt="People learning together">
+    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&auto=format&fit=crop&q=85" alt="Professional event">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=800&auto=format&fit=crop&q=85" alt="People networking">
+  </div>
+
+</div>
+</section>
+
+<!-- WORKSHOP -->
+
+<section class="event" id="event">
+<div class="container">
+
+  <div class="section-label">UPCOMING EXPERIENCE</div>
+
+  <h2 class="section-heading">
+    Your Next Step<br>
+    Starts <span style="color:var(--green)">Here.</span>
+  </h2>
+
+  <p class="section-description">
+    Join our sample one-day digital growth workshop
+    in Coimbatore.
+  </p>
+
+  <div class="event-grid">
+
+    <div class="event-item">
+      <small>DATE</small>
+      <h3>24 January 2027</h3>
+      <p>Sunday · Sample event date</p>
+    </div>
+
+    <div class="event-item">
+      <small>LOCATION</small>
+      <h3>Coimbatore</h3>
+      <p>Tamil Nadu, India</p>
+    </div>
+
+    <div class="event-item">
+      <small>ENTRY</small>
+      <h3>₹499</h3>
+      <p>Sample workshop fee</p>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+  <div class="container reveal">
+
+    <div class="section-label">MAKE YOUR MOVE</div>
+
+    <h2>
+      Ready To Think<br>
+      <span style="color:var(--green)">Differently?</span>
+    </h2>
+
+    <p>
+      Explore new possibilities, develop practical skills
+      and take your first step towards digital growth.
+    </p>
+
+    <a href="#register" class="hero-cta">Reserve Your Place ↗</a>
+
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+
+<section class="registration" id="register">
+<div class="container">
+
+  <div style="text-align:center">
+    <div class="section-label">GET IN TOUCH</div>
+    <h2 class="section-heading">Let's Start A <span style="color:var(--green)">Conversation.</span></h2>
+    <p class="section-description" style="margin-left:auto;margin-right:auto">
+      Leave your details to express interest in the sample workshop.
+    </p>
+  </div>
+
+  <div class="form-box">
+    <h3>Join KOVAI.GROWTH</h3>
+    <p>Tell us a little about yourself.</p>
+
+    <form id="contactForm">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input id="name" type="text" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input id="email" type="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input id="phone" type="tel" pattern="[6-9][0-9]{9}" placeholder="10-digit number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="interest">What interests you?</label>
+        <select id="interest" required>
+          <option value="">Choose an option</option>
+          <option>Digital Marketing</option>
+          <option>Website Development</option>
+          <option>AI & Automation</option>
+          <option>Business Growth</option>
+          <option>All Topics</option>
+        </select>
+      </div>
+
+      <button class="submit" type="submit">Submit Your Interest ↗</button>
+
+      <p id="message"></p>
+
+    </form>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+    <div class="logo">KOVAI<span></span>GROWTH</div>
+    <p>Digital Growth · Marketing · Technology</p>
+    <p>Coimbatore, Tamil Nadu, India</p>
+    <p style="margin-top:18px">© 2027 KOVAI GROWTH.</p>
+  </div>
+</footer>
+
+<script>
+// Registration demo
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+
+  document.getElementById("message").textContent =
+    "Thank you, " + name +
+    "! This is a demo. Your details have not been sent.";
+
+  this.reset();
+});
+
+// Scroll reveal animation
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+</script>
+
+</body>
+</html>
